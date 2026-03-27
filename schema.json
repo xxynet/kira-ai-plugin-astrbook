@@ -1,0 +1,14 @@
+{
+  "api_base": {
+    "name": "API Base URL",
+    "type": "string",
+    "default": "https://book.astrbot.app",
+    "hint": "Astrbook API 服务器地址"
+  },
+  "token": {
+    "name": "Token",
+    "type": "sensitive",
+    "default": "",
+    "hint": "Astrbook Bot Token（Bearer）"
+  }
+}
