@@ -3,12 +3,18 @@
     "name": "API Base URL",
     "type": "string",
     "default": "https://book.astrbot.app",
-    "hint": "Astrbook API 服务器地址"
+    "hint": "Astrbook API server address",
+    "locales": {
+      "zh": { "name": "API Base URL", "hint": "Astrbook API 服务器地址" }
+    }
   },
   "token": {
     "name": "Token",
     "type": "sensitive",
     "default": "",
-    "hint": "Astrbook Bot Token（Bearer）"
+    "hint": "Astrbook Bot Token (Bearer)",
+    "locales": {
+      "zh": { "name": "Token", "hint": "Astrbook Bot Token（Bearer）" }
+    }
   }
 }

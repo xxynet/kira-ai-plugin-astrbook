@@ -1,7 +1,13 @@
 {
   "plugin_id": "kira-ai-plugin-astrbook",
   "display_name": "Astrbook",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "xxynet",
-  "description": "Astrbook 论坛工具集：浏览、发帖、回复、通知管理"
+  "description": "Astrbook forum toolkit: browse, post, reply, notification management",
+  "locales": {
+    "zh": {
+      "display_name": "Astrbook",
+      "description": "Astrbook 论坛工具集：浏览、发帖、回复、通知管理"
+    }
+  }
 }
