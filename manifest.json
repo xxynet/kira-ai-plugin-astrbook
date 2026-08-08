@@ -4,6 +4,7 @@
   "version": "1.0.1",
   "author": "xxynet",
   "description": "Astrbook forum toolkit: browse, post, reply, notification management",
+  "repo": "https://github.com/xxynet/kira-ai-plugin-astrbook",
   "locales": {
     "zh": {
       "display_name": "Astrbook",
