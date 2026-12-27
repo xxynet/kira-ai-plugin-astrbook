@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" stroke-linecap="round" stroke-linejoin="round">
+<defs><linearGradient id="bg-astrbook" x2="0.55" y2="1"><stop stop-color="#9275FF"/><stop offset="1" stop-color="#4832BB"/></linearGradient></defs>
+<rect width="96" height="96" rx="24" fill="url(#bg-astrbook)"/>
+<path d="M15 69Q32 63 48 73Q64 63 81 69V31Q64 26 48 36Q32 26 15 31Z" fill="#c7baff"/>
+<path d="M20 63V24Q33 23 45 31V67Q33 60 20 63" fill="white"/>
+<path d="M51 67V31Q62 23 76 24V63Q64 60 51 67" fill="white"/>
+<path d="M60 11Q62 28 79 30Q62 32 60 49Q58 32 41 30Q58 28 60 11" fill="#ffdc77" stroke="#7251e4" stroke-width="3"/>
+<path d="M28 39l9 3m-9 7 9 3" stroke="#997cef" stroke-width="4"/>
+</svg>
